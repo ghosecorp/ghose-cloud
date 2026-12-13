@@ -2,7 +2,6 @@
 -- =====================================================
 -- GHOSE CLOUD
 -- Multi-tenant cloud infrastructure platform
--- PostgreSQL 18+
 -- Time standard: UTC
 -- =====================================================
 
